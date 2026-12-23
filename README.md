@@ -34,4 +34,11 @@ The project demonstrates how mathematical modelling, motor control and encoder f
 
 [Watch the AGV Simulation Video](https://drive.google.com/file/d/1aTro88soHAHLGm_fPoSsegJujJN_ZlaP/view?usp=drive_link)
 
+### Motor Simulation
+![Motor Simulation](screenshots/motor_simulation.png)
 
+### Movement Results
+![Movement Results](screenshots/movement_results.png)
+
+### AGV Animation
+![AGV Animation](screenshots/agv_animation.png)
