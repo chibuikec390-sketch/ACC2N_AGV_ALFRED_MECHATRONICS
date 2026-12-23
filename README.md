@@ -41,4 +41,4 @@ The project demonstrates how mathematical modelling, motor control and encoder f
 ![Movement Results](movement_results.png)
 
 ### AGV Animation
-![AGV Animation](agv_ animation.png)
+![AGV Animation](agv_animation.png)
